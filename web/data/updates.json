@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-28T23:25:24.770495+00:00",
-    "total_updates": 1655,
+    "generated_at": "2026-11-29T23:44:53.701111+00:00",
+    "total_updates": 1656,
     "total_outages": 181,
     "platform_breakdown": {
       "community": 419,
-      "google_ads": 422,
+      "google_ads": 423,
       "linkedin": 60,
       "meta": 628,
       "microsoft": 42,
@@ -16,6 +16,29 @@
     "engine_version": "2.0.0"
   },
   "updates": [
+    {
+      "id": 1677,
+      "platform": "google",
+      "title": "SERoundtable: Google Search Ranking Volatility - The Calm Before The Storm",
+      "original_url": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+      "published_at": "2026-11-29T23:44:36.574548+00:00",
+      "category": "feature",
+      "raw_content": "Google Search Ranking Volatility - The Calm Before The Storm. Google just completed the rollout of the Google November 2026 core update and then preannounced the December 2026 core update. Additionally, Google released new search ranking documentation, including new information on AI ranking and linking, and more. The big question every SEO is asking is: how big will this Google December 2026 core update be?",
+      "egyptian_summary": "📢 مستجدات وتفاصيل مهنية من Google Ads: SERoundtable: Google Search Ranking Volatility - The Calm Before The Storm.\nأبرز ما ورد في التفاصيل: Google Search Ranking Volatility - The Calm Before The Storm. Google just completed the rollout of the Google November 2026 core update and then preannounced the December 2026 core update.",
+      "media_buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
+      "hash_sha256": "1552f7456fa5fb796a7369fb30c2ea01f547b2e94daff0afc9d120699d70d5c5",
+      "is_outage": false,
+      "created_at": "2026-11-29T23:44:37.856902+00:00",
+      "inferred_platform": "google_ads",
+      "source_name": "Search Engine Roundtable",
+      "raw_platform": "google_ads",
+      "platformName": "Google Ads",
+      "categoryLabel": "📌 ميزات وتحديثات",
+      "summary_egyptian": "📢 مستجدات وتفاصيل مهنية من Google Ads: SERoundtable: Google Search Ranking Volatility - The Calm Before The Storm.\nأبرز ما ورد في التفاصيل: Google Search Ranking Volatility - The Calm Before The Storm. Google just completed the rollout of the Google November 2026 core update and then preannounced the December 2026 core update.",
+      "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
+      "source_url": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+      "timestamp": "2026-11-29T23:44:36.574548+00:00"
+    },
     {
       "id": 1676,
       "platform": "community",
@@ -5741,29 +5764,6 @@
       "summary_egyptian": "📢 مستجدات وتفاصيل مهنية من مجتمع الميديا بايرز والـ PPC: Marketing Dive: How CeraVe’s ‘Dune’ deal takes the brand’s social-first playbook global.\nأبرز ما ورد في التفاصيل: The L’Oréal brand’s first film partnership makes it the “Official Moisturizer of Arrakis” ahead of the blockbuster’s Dec.",
       "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
       "source_url": "https://www.marketingdive.com/news/how-ceraves-dune-deal-takes-the-brands-social-first-playbook-global/874654/",
-      "timestamp": "2026-11-16T14:00:00+00:00"
-    },
-    {
-      "id": 1416,
-      "platform": "google",
-      "title": "Google Ads: How to find the best Black Friday deals and shop smarter",
-      "original_url": "https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/",
-      "published_at": "2026-11-16T14:00:00+00:00",
-      "category": "feature",
-      "raw_content": "Track price drops, organize your cart, and find thoughtful gifts faster this Black Friday and Cyber Monday with these Google tools.",
-      "egyptian_summary": "📢 مستجدات وتفاصيل مهنية من Google Ads: How to find the best Black Friday deals and shop smarter.\nأبرز ما ورد في التفاصيل: Track price drops, organize your cart, and find thoughtful gifts faster this Black Friday and Cyber Monday with these Google tools.",
-      "media_buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
-      "hash_sha256": "eb0a4786079b986a318bc238b06d4ff51f8985079761edc77610ec3a74eaa22a",
-      "is_outage": false,
-      "created_at": "2026-11-17T01:39:09.529006+00:00",
-      "inferred_platform": "google_ads",
-      "source_name": "Google Ads & Commerce Blog",
-      "raw_platform": "google_ads",
-      "platformName": "Google Ads",
-      "categoryLabel": "📌 ميزات وتحديثات",
-      "summary_egyptian": "📢 مستجدات وتفاصيل مهنية من Google Ads: How to find the best Black Friday deals and shop smarter.\nأبرز ما ورد في التفاصيل: Track price drops, organize your cart, and find thoughtful gifts faster this Black Friday and Cyber Monday with these Google tools.",
-      "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
-      "source_url": "https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/",
       "timestamp": "2026-11-16T14:00:00+00:00"
     }
   ]
