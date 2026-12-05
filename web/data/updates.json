@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-05T00:41:29.816616+00:00",
-    "total_updates": 1795,
+    "generated_at": "2026-12-05T23:52:53.108666+00:00",
+    "total_updates": 1796,
     "total_outages": 193,
     "platform_breakdown": {
       "community": 470,
-      "google_ads": 467,
+      "google_ads": 468,
       "linkedin": 66,
       "meta": 651,
       "microsoft": 45,
@@ -16,6 +16,29 @@
     "engine_version": "2.0.0"
   },
   "updates": [
+    {
+      "id": 1817,
+      "platform": "google",
+      "title": "Search Engine Journal: Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+      "original_url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "category": "feature",
+      "raw_content": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week. The post Google Reveals AI Click Data & How It Picks Sources – SEO Pulse appeared first on Search Engine Journal .",
+      "egyptian_summary": "📢 مستجدات وتفاصيل مهنية من Google Ads: Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern.\nأبرز ما ورد في التفاصيل: Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week.",
+      "media_buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
+      "hash_sha256": "a3d832f5bb4dfd7be7cb74cd55aebc5c82060dbc3bb75cd559f72384bc5b5675",
+      "is_outage": false,
+      "created_at": "2026-12-05T23:52:53.085407+00:00",
+      "inferred_platform": "google_ads",
+      "source_name": "Search Engine Journal",
+      "raw_platform": "google_ads",
+      "platformName": "Google Ads",
+      "categoryLabel": "📌 ميزات وتحديثات",
+      "summary_egyptian": "📢 مستجدات وتفاصيل مهنية من Google Ads: Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern.\nأبرز ما ورد في التفاصيل: Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week.",
+      "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
+      "source_url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+      "timestamp": "2026-12-05T13:00:00+00:00"
+    },
     {
       "id": 1804,
       "platform": "microsoft",
@@ -5742,29 +5765,6 @@
       "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
       "source_url": "https://www.searchenginejournal.com/seo-pulse-wordpress-random-redirects-branded-api-data-cdn-advice/598173/",
       "timestamp": "2026-11-21T13:00:00+00:00"
-    },
-    {
-      "id": 1567,
-      "platform": "community",
-      "title": "Modern Retail: 2026 marked a turning point for artificial dye removal from food",
-      "original_url": "https://www.modernretail.co/podcasts/2026-artificial-dye-removal-from-food/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-      "published_at": "2026-11-21T05:00:00+00:00",
-      "category": "feature",
-      "raw_content": "Subscribe: Apple Podcasts • Spotify As consumer demand for clean-label products grows, major food producers are increasingly phasing out artificial food dyes for natural and plant-based alternatives. Driven by these shifting standards, retailers such as Target and Walmart have announced pledges to remove synthetic colors. These changes also come as state-level regulations take effect, such as California’s AB 418 banning specific additives. As such, food brands across categories like cereals, snacks and confections are actively reformulating their core lineups. The movement has led legacy companies to navigate the complicated supply chain and visual challenges of revamping iconic products. Continue reading this article on modernretail.co . Sign up for Modern Retail newsletters to get the latest on the shifting dynamics between retail’s old and new guards.",
-      "egyptian_summary": "📢 مستجدات وتفاصيل مهنية من مجتمع الميديا بايرز والـ PPC: Modern Retail: 2026 marked a turning point for artificial dye removal from food.\nأبرز ما ورد في التفاصيل: Subscribe: Apple Podcasts • Spotify As consumer demand for clean-label products grows, major food producers are increasingly phasing out artificial food dyes for natural and plant-based alternatives. Driven by these shifting standards, retailers such as Target and Walmart have announced pledges to remove synthetic colors.",
-      "media_buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
-      "hash_sha256": "d3a02440aa5c0e5774810509beda01cee9e3cfa8c01894e6569ca3bf5d7d7c7c",
-      "is_outage": false,
-      "created_at": "2026-11-21T22:50:09.788032+00:00",
-      "inferred_platform": "community",
-      "source_name": "Modern Retail",
-      "raw_platform": "community",
-      "platformName": "مجتمعات المسوقين",
-      "categoryLabel": "📌 ميزات وتحديثات",
-      "summary_egyptian": "📢 مستجدات وتفاصيل مهنية من مجتمع الميديا بايرز والـ PPC: Modern Retail: 2026 marked a turning point for artificial dye removal from food.\nأبرز ما ورد في التفاصيل: Subscribe: Apple Podcasts • Spotify As consumer demand for clean-label products grows, major food producers are increasingly phasing out artificial food dyes for natural and plant-based alternatives. Driven by these shifting standards, retailers such as Target and Walmart have announced pledges to remove synthetic colors.",
-      "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
-      "source_url": "https://www.modernretail.co/podcasts/2026-artificial-dye-removal-from-food/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-      "timestamp": "2026-11-21T05:00:00+00:00"
     }
   ]
 }
