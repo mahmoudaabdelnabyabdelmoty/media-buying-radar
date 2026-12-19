@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T21:39:13.159223+00:00",
-    "total_updates": 2090,
+    "generated_at": "2026-12-19T20:55:34.864058+00:00",
+    "total_updates": 2091,
     "total_outages": 228,
     "platform_breakdown": {
       "community": 567,
-      "google_ads": 572,
+      "google_ads": 573,
       "linkedin": 85,
       "meta": 696,
       "microsoft": 51,
@@ -16,6 +16,29 @@
     "engine_version": "2.0.0"
   },
   "updates": [
+    {
+      "id": 2112,
+      "platform": "google",
+      "title": "Search Engine Journal: 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern",
+      "original_url": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "category": "feature",
+      "raw_content": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks. The post 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse appeared first on Search Engine Journal .",
+      "egyptian_summary": "📢 مستجدات وتفاصيل مهنية من Google Ads: 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern.\nأبرز ما ورد في التفاصيل: Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks.",
+      "media_buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
+      "hash_sha256": "43e94a75715e13d0991c4c1149b02d782d2a64ffa8b815db7f2156bf7197aa1d",
+      "is_outage": false,
+      "created_at": "2026-12-19T20:55:34.834040+00:00",
+      "inferred_platform": "google_ads",
+      "source_name": "Search Engine Journal",
+      "raw_platform": "google_ads",
+      "platformName": "Google Ads",
+      "categoryLabel": "📌 ميزات وتحديثات",
+      "summary_egyptian": "📢 مستجدات وتفاصيل مهنية من Google Ads: 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern.\nأبرز ما ورد في التفاصيل: Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks.",
+      "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
+      "source_url": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+      "timestamp": "2026-12-19T13:00:00+00:00"
+    },
     {
       "id": 2099,
       "platform": "google",
@@ -5742,29 +5765,6 @@
       "buyer_impact": "1. 🛑 احذر تعديل الميزانيات أو التسرع في إيقاف الحملات الناجحة حتى تعلن المنصة عن استقرار الخوادم تماماً.\n2. 🔍 افحص لوحة الحالة الرسمية للتأكد مما إذا كانت المشكلة عامة لدى الجميع أو خاصة بحسابك فقط.\n3. ⏱️ انتظر إشعار التعافي، وبعدها راجع سجل الصرف للتأكد من عدم وجود خصومات غير مبررة.",
       "source_url": "https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/",
       "timestamp": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": 1844,
-      "platform": "google",
-      "title": "Search Engine Roundtable: OpenAI Tests More Visual ChatGPT Ads With Call-To-Action",
-      "original_url": "https://www.seroundtable.com/visual-chatgpt-ads-42697.html",
-      "published_at": "2026-12-08T05:59:14.210546+00:00",
-      "category": "feature",
-      "raw_content": "OpenAI Tests More Visual ChatGPT Ads With Call-To-Action. The content at the Search Engine Roundtable are the sole opinion of the authors and in no way reflect views of RustyBrick ®, Inc Copyright © 1994-2026 RustyBrick ®, Inc. Web Development All Rights Reserved. This work by Search Engine Roundtable is licensed under a Creative Commons Attribution 3.0 United States License. Creative Commons License and YouTube videos under YouTube's ToS.",
-      "egyptian_summary": "📢 مستجدات وتفاصيل مهنية من Google Ads: OpenAI Tests More Visual ChatGPT Ads With Call-To-Action.\nأبرز ما ورد في التفاصيل: OpenAI Tests More Visual ChatGPT Ads With Call-To-Action. The content at the Search Engine Roundtable are the sole opinion of the authors and in no way reflect views of RustyBrick ®, Inc Copyright © 1994-2026 RustyBrick ®, Inc.",
-      "media_buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
-      "hash_sha256": "8bd8aef53ad38ba3161543a8aa021c93da514dbcb19c11a865e15d39cc95d31e",
-      "is_outage": false,
-      "created_at": "2026-12-08T05:59:17.659373+00:00",
-      "inferred_platform": "google_ads",
-      "source_name": "Search Engine Roundtable",
-      "raw_platform": "google_ads",
-      "platformName": "Google Ads",
-      "categoryLabel": "📌 ميزات وتحديثات",
-      "summary_egyptian": "📢 مستجدات وتفاصيل مهنية من Google Ads: OpenAI Tests More Visual ChatGPT Ads With Call-To-Action.\nأبرز ما ورد في التفاصيل: OpenAI Tests More Visual ChatGPT Ads With Call-To-Action. The content at the Search Engine Roundtable are the sole opinion of the authors and in no way reflect views of RustyBrick ®, Inc Copyright © 1994-2026 RustyBrick ®, Inc.",
-      "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
-      "source_url": "https://www.seroundtable.com/visual-chatgpt-ads-42697.html",
-      "timestamp": "2026-12-08T05:59:14.210546+00:00"
     }
   ]
 }
