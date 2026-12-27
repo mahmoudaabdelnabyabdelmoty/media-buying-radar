@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-26T21:27:09.368024+00:00",
-    "total_updates": 2196,
+    "generated_at": "2026-12-27T21:55:33.316746+00:00",
+    "total_updates": 2197,
     "total_outages": 241,
     "platform_breakdown": {
       "community": 602,
-      "google_ads": 620,
+      "google_ads": 621,
       "linkedin": 88,
       "meta": 708,
       "microsoft": 55,
@@ -16,6 +16,29 @@
     "engine_version": "2.0.0"
   },
   "updates": [
+    {
+      "id": 2218,
+      "platform": "google",
+      "title": "SERoundtable: Reports Of Spike In Google Business Profile Suspensions Over Christmas",
+      "original_url": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+      "published_at": "2026-12-27T21:55:16.693509+00:00",
+      "category": "feature",
+      "raw_content": "Reports Of Spike In Google Business Profile Suspensions Over Christmas. I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles. This seems to have started around December 23rd and continued through the Christmas holiday.",
+      "egyptian_summary": "📢 مستجدات وتفاصيل مهنية من Google Ads: SERoundtable: Reports Of Spike In Google Business Profile Suspensions Over Christmas.\nأبرز ما ورد في التفاصيل: Reports Of Spike In Google Business Profile Suspensions Over Christmas. I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles.",
+      "media_buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
+      "hash_sha256": "6cedd3fc00ed10caa7084612c3da79af9a2e6c17a1834547809005dc6335c8b8",
+      "is_outage": false,
+      "created_at": "2026-12-27T21:55:18.044759+00:00",
+      "inferred_platform": "google_ads",
+      "source_name": "Search Engine Roundtable",
+      "raw_platform": "google_ads",
+      "platformName": "Google Ads",
+      "categoryLabel": "📌 ميزات وتحديثات",
+      "summary_egyptian": "📢 مستجدات وتفاصيل مهنية من Google Ads: SERoundtable: Reports Of Spike In Google Business Profile Suspensions Over Christmas.\nأبرز ما ورد في التفاصيل: Reports Of Spike In Google Business Profile Suspensions Over Christmas. I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles.",
+      "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
+      "source_url": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+      "timestamp": "2026-12-27T21:55:16.693509+00:00"
+    },
     {
       "id": 2214,
       "platform": "microsoft",
@@ -5742,29 +5765,6 @@
       "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
       "source_url": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
       "timestamp": "2026-12-12T13:00:00+00:00"
-    },
-    {
-      "id": 1959,
-      "platform": "google",
-      "title": "Search Engine Roundtable: ChatGPT Business Hub Insights Gets Custom Date Range Selector",
-      "original_url": "https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html",
-      "published_at": "2026-12-12T09:12:45.903756+00:00",
-      "category": "feature",
-      "raw_content": "ChatGPT Business Hub Insights Gets Custom Date Range Selector. OpenAI has added a custom date range picker to the new ChatGPT Business Hub insights section. This custom date range selector was not there when this first launched and now it lets you pick a start and end date to see your ChatGPT insights data.",
-      "egyptian_summary": "📢 مستجدات وتفاصيل مهنية من Google Ads: ChatGPT Business Hub Insights Gets Custom Date Range Selector.\nأبرز ما ورد في التفاصيل: ChatGPT Business Hub Insights Gets Custom Date Range Selector. OpenAI has added a custom date range picker to the new ChatGPT Business Hub insights section.",
-      "media_buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
-      "hash_sha256": "a93586efe226a5c37b0984bf1efb72b6e7301e47a82166499be7180fc8bca747",
-      "is_outage": false,
-      "created_at": "2026-12-12T09:12:46.600239+00:00",
-      "inferred_platform": "google_ads",
-      "source_name": "Search Engine Roundtable",
-      "raw_platform": "google_ads",
-      "platformName": "Google Ads",
-      "categoryLabel": "📌 ميزات وتحديثات",
-      "summary_egyptian": "📢 مستجدات وتفاصيل مهنية من Google Ads: ChatGPT Business Hub Insights Gets Custom Date Range Selector.\nأبرز ما ورد في التفاصيل: ChatGPT Business Hub Insights Gets Custom Date Range Selector. OpenAI has added a custom date range picker to the new ChatGPT Business Hub insights section.",
-      "buyer_impact": "1. 🔍 راجع بنية حملاتك ذات الصلة وتأكد من ملائمة استراتيجية الاستهداف والمحتوى مع هذه التطورات.\n2. 💡 اختبر أي تنسيقات أو أدوات جديدة في مجموعة إعلانية تجريبية بميزانية معتدلة لقياس العائد العملي.\n3. 📈 تابع مؤشرات التحويل وتكلفة الاستحواذ على مدار 48 ساعة للتأكد من ثبات النتائج قبل التوسع.",
-      "source_url": "https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html",
-      "timestamp": "2026-12-12T09:12:45.903756+00:00"
     }
   ]
 }
